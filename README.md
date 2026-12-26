@@ -41,6 +41,11 @@
   </a>
 </div>
 
+  <a href="https://www.linkedin.com/in/manoel-davy-b1b171318" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" width="110" height="40" alt="linkedin logo" />
+  </a>
+</div>
+
 ###
 
 <div>
